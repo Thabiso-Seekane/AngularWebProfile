@@ -1,0 +1,25 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- About Me -->
+        <div class="shadow-lg border border-gray-200 rounded-lg p-8 bg-white">
+            <div class="text-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-900">About Me</h2>
+                <img src="/Untitled.png" alt="profile picture" class="w-42 h-42 md:w-50 md:h-50 rounded-full mx-auto shadow-lg mb-4 object-cover block" loading="lazy">
+                <p>Passionate Java Developer with over 3 years of hands-on experience building scalable and efficient systems. Driven by curiosity and continuous learning, I thrive on solving complex problems and embracing new technologies. I aspire to make a meaningful impact in the tech industry through innovation and high-quality software solutions.</p>
+            </div>
+        </div>
+        <!-- Featured Projects -->
+        <div class="shadow-lg border border-gray-200 rounded-lg p-8 bg-white">
+            <div class="text-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-900">Featured Projects</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div *ngFor="let project of projects" class="text-center">
+                    <img [src]="project.pictures[0]" alt="{{project.name}}" class="w-full h-48 object-cover rounded-lg mx-auto mb-4 shadow-md">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">{{project.name}}</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

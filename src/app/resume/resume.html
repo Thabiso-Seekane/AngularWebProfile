@@ -1,0 +1,175 @@
+<div class="container mx-auto max-w-6xl px-4 py-16">
+  <div class="text-center mb-16">
+    <button 
+      (click)="DownloadFile()" 
+      class="inline-block bg-linear-to-r from-blue-500 to-blue-700 text-white px-12 py-5 rounded-2xl shadow-2xl border-2 border-transparent hover:from-blue-600 hover:to-blue-800 transform hover:-translate-y-2 transition-all duration-300 font-bold text-xl mb-12">
+      Download PDF Resume
+    </button>
+  </div>
+
+  <mat-accordion multi class="max-w-4xl mx-auto shadow-xl" hideToggle="false">
+    
+    <!-- Work Experience -->
+    <mat-expansion-panel class="shadow-2xl rounded-3xl mb-8 overflow-hidden">
+      <mat-expansion-panel-header collapsedHeight="64px" expandedHeight="64px">
+        <mat-panel-title class="text-3xl font-black bg-linear-to-r from-gray-800 to-gray-600 text-white p-4 rounded-t-3xl w-full">
+          Work Experience
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+      <div class="p-12 bg-linear-to-b from-slate-50 to-white">
+        <div class="space-y-8">
+          <div class="border-l-4 border-blue-500 pl-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">Software Engineer</h2>
+            <h3 class="text-xl font-semibold text-blue-600 mb-4">Irdeto</h3>
+            <ul class="space-y-2 text-lg text-gray-700">
+              <li>• Designed and delivered automated workflow solutions and OTT content security architectures.</li>
+              <li>• Development in JAVA, C#, Python, PHP, Stylesheets in Linux/Windows environment, with MySQL</li>
+              <li>• Integrated, and maintained containerized solutions in Docker and OpenShift, improving reliability and streamlining deployments.</li>
+              <li>• Backend automation for DStv Video-on-Demand workflows.</li>
+            </ul>
+          </div>
+          <hr class="border-gray-300 my-6">
+          <div class="border-l-4 border-green-500 pl-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">Junior Java Developer</h2>
+            <h3 class="text-xl font-semibold text-green-600 mb-4">Umuzi Academy</h3>
+            <ul class="space-y-2 text-lg text-gray-700">
+              <li>• Write and maintain source code.</li>
+              <li>• Developed a strong understanding of Springboot framework.</li>
+              <li>• Created and implemented Asset management system.</li>
+              <li>• Solid understanding of API's and postman.</li>
+            </ul>
+          </div>
+          <hr class="border-gray-300 my-6">
+          <div class="border-l-4 border-purple-500 pl-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">System Support Administrator</h2>
+            <h3 class="text-xl font-semibold text-purple-600 mb-4">South African Airways Technical</h3>
+            <ul class="space-y-2 text-lg text-gray-700">
+              <li>• Installing and configure software and hardware.</li>
+              <li>• Maintain and update SAAT apps (Techdata and Citrix).</li>
+              <li>• Make sure the latest data is available online.</li>
+              <li>• Grant permission access to systems.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </mat-expansion-panel>
+
+    <!-- Education -->
+    <mat-expansion-panel class="shadow-2xl rounded-3xl mb-8 overflow-hidden">
+      <mat-expansion-panel-header collapsedHeight="64px" expandedHeight="64px">
+        <mat-panel-title class="text-3xl font-black bg-linear-to-r from-emerald-600 to-emerald-700 text-white p-4 rounded-t-3xl w-full">
+          Education
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+      <div class="p-12 bg-linear-to-b from-emerald-50 to-white">
+        <div class="border-l-4 border-emerald-500 pl-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-2">National Diploma in System Development</h2>
+          <h3 class="text-xl font-semibold text-emerald-600 mb-6">PC Training and Business College</h3>
+          <ul class="grid grid-cols-2 gap-4 text-lg text-gray-700">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+              Java
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+              C#
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+              C++
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+              HTML & CSS
+            </li>
+          </ul>
+        </div>
+      </div>
+    </mat-expansion-panel>
+
+    <!-- Skills -->
+    <mat-expansion-panel class="shadow-2xl rounded-3xl mb-8 overflow-hidden">
+      <mat-expansion-panel-header collapsedHeight="64px" expandedHeight="64px">
+        <mat-panel-title class="text-3xl font-black bg-linear-to-r from-purple-600 to-purple-700 text-white p-4 rounded-t-3xl w-full">
+          Skills
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+      <div class="p-12 bg-linear-to-b from-purple-50 to-white">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <h3 class="text-2xl font-bold text-purple-800 mb-6 text-center md:text-left">Programming Languages</h3>
+            <ul class="space-y-3 text-xl text-gray-700">
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-linear-to-r from-yellow-400 to-orange-400 rounded-full mr-4"></div>
+                Java
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-linear-to-r from-green-400 to-blue-400 rounded-full mr-4"></div>
+                Python
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-linear-to-r from-blue-400 to-indigo-400 rounded-full mr-4"></div>
+                C#
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-linear-to-r from-gray-400 to-gray-600 rounded-full mr-4"></div>
+                C
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold text-purple-800 mb-6 text-center md:text-left">Frameworks</h3>
+            <ul class="space-y-3 text-xl text-gray-700">
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-green-500 rounded-full mr-4"></div>
+                Springboot
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-orange-500 rounded-full mr-4"></div>
+                Angular
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-green-500 rounded-full mr-4"></div>
+                Node.JS
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-green-500 rounded-full mr-4"></div>
+                Spring
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold text-purple-800 mb-6 text-center md:text-left">Other Skills</h3>
+            <ul class="space-y-3 text-xl text-gray-700">
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-gray-600 rounded-full mr-4"></div>
+                Version Control Git
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-blue-500 rounded-full mr-4"></div>
+                MVC Architecture
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm border border-purple-100 hover:border-purple-300">
+                <div class="w-3 h-3 bg-indigo-500 rounded-full mr-4"></div>
+                Agile Development
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </mat-expansion-panel>
+
+    <!-- Certifications -->
+    <mat-expansion-panel class="shadow-2xl rounded-3xl overflow-hidden">
+      <mat-expansion-panel-header collapsedHeight="64px" expandedHeight="64px">
+        <mat-panel-title class="text-3xl font-black bg-linear-to-r from-rose-500 to-pink-600 text-white p-4 rounded-t-3xl w-full">
+          Certifications
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+      <div class="p-12 bg-linear-to-b from-rose-50 to-white">
+        <p class="text-xl text-gray-700 leading-relaxed">will Add certifications, online courses, bootcamps, and professional development achievements right here.</p>
+      </div>
+    </mat-expansion-panel>
+
+  </mat-accordion>
+</div>
